@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Better Portfolio</title>
+  <meta name="description" content="About Better — UI/UX Designer based in Seoul.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Better<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav">
+  <button class="mobile-close" aria-label="Close">✕</button>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home<span>.</span></a></li>
+    <li><a href="work.html">Work<span>.</span></a></li>
+    <li><a href="about.html" class="active">About<span>.</span></a></li>
+    <li><a href="contact.html">Contact<span>.</span></a></li>
+  </ul>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-label">About Me</div>
+  <h1>The person<br>behind the work.</h1>
+  <p>Designer, observer, and craft obsessive. Here's a bit about where I came from and where I'm going.</p>
+</div>
+
+<!-- ABOUT CONTENT -->
+<section>
+  <div class="about-layout">
+    <!-- PHOTO -->
+    <div>
+      <div class="about-photo reveal">
+        <div class="about-photo-placeholder">B.</div>
+        <div class="about-photo-accent"></div>
+      </div>
+      <!-- STATS -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--gray-200);border:1px solid var(--gray-200);margin-top:24px;border-radius:2px;overflow:hidden;">
+        <div style="background:var(--white);padding:24px 20px;">
+          <div style="font-size:32px;font-weight:900;letter-spacing:-0.04em;"><span class="counter" data-target="5" data-suffix="+">0</span></div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray-400);margin-top:4px;">Years Exp.</div>
+        </div>
+        <div style="background:var(--white);padding:24px 20px;">
+          <div style="font-size:32px;font-weight:900;letter-spacing:-0.04em;color:var(--orange);"><span class="counter" data-target="48" data-suffix="+">0</span></div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray-400);margin-top:4px;">Projects</div>
+        </div>
+        <div style="background:var(--white);padding:24px 20px;">
+          <div style="font-size:32px;font-weight:900;letter-spacing:-0.04em;"><span class="counter" data-target="32" data-suffix="+">0</span></div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray-400);margin-top:4px;">Clients</div>
+        </div>
+        <div style="background:var(--white);padding:24px 20px;">
+          <div style="font-size:32px;font-weight:900;letter-spacing:-0.04em;color:var(--orange);">4</div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gray-400);margin-top:4px;">Awards</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="about-content">
+      <div class="section-label">My Story</div>
+      <h2 class="reveal">I believe good design<br>changes <em>everything</em>.</h2>
+
+      <p class="about-bio reveal">Hi, I'm <strong>Better</strong> — a product and brand designer based in Seoul, South Korea. I've spent the last five years helping startups and established companies craft digital experiences that are both beautiful and genuinely useful.</p>
+
+      <p class="about-bio reveal">My design journey started with a deep curiosity about why some interfaces feel effortless while others cause frustration. That question led me to study the intersection of psychology, technology, and aesthetics — and I've never stopped exploring it.</p>
+
+      <p class="about-bio reveal">When I'm not pushing pixels, you'll find me at a coffee shop sketching ideas in a moleskine, hiking trails around Seoul, or dissecting the design language of everyday objects.</p>
+
+      <div class="divider"></div>
+
+      <!-- SKILLS -->
+      <div class="skills-section-title reveal">Design Skills</div>
+      <div class="skills-bar-list reveal">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>UI / UX Design</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Brand Identity</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Design Systems</span><span>88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Motion Design</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Front-End (HTML/CSS)</span><span>72%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72%"></div></div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- TOOLS -->
+      <div class="skills-section-title reveal">Tools & Software</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;" class="reveal">
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Figma</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Framer</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Adobe XD</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Illustrator</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Photoshop</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">After Effects</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Principle</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Spline</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">Notion</span>
+        <span class="tag" style="padding:8px 16px;font-size:12px;">VS Code</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- EXPERIENCE -->
+      <div class="skills-section-title reveal">Experience</div>
+      <div class="exp-list">
+        <div class="exp-item reveal">
+          <div class="exp-year">2022 –<br>Present</div>
+          <div>
+            <div class="exp-role">Senior Product Designer</div>
+            <div class="exp-company">Kakao Corp. · Seoul</div>
+            <p class="exp-desc">Leading design for the Kakao Pay checkout experience, managing a team of 3 junior designers, and establishing the payment design system used across 6 products.</p>
+          </div>
+        </div>
+        <div class="exp-item reveal">
+          <div class="exp-year">2020 –<br>2022</div>
+          <div>
+            <div class="exp-role">UX Designer</div>
+            <div class="exp-company">Toss (Viva Republica) · Seoul</div>
+            <p class="exp-desc">Redesigned the onboarding flow reducing drop-off by 32%. Conducted extensive user research and led A/B testing for key product features.</p>
+          </div>
+        </div>
+        <div class="exp-item reveal">
+          <div class="exp-year">2019 –<br>2020</div>
+          <div>
+            <div class="exp-role">UI Designer</div>
+            <div class="exp-company">Studio UXUI · Freelance</div>
+            <p class="exp-desc">Worked across 15+ client projects spanning fintech, e-commerce, and SaaS. Established strong foundations in visual design and design systems.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- EDUCATION -->
+      <div class="skills-section-title reveal">Education</div>
+      <div class="exp-list">
+        <div class="exp-item reveal">
+          <div class="exp-year">2015 –<br>2019</div>
+          <div>
+            <div class="exp-role">B.F.A. Visual Communication Design</div>
+            <div class="exp-company">Hongik University · Seoul</div>
+            <p class="exp-desc">Graduated with honors. Thesis project on "Cognitive Load in Mobile Banking Interfaces" won the university's design excellence award.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section style="background:var(--gray-100);">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-label">Recognition</div>
+      <h2 class="section-title">Awards &amp; Features</h2>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0;">
+    <div style="display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;padding:32px 0;border-bottom:1px solid var(--gray-200);" class="reveal">
+      <div style="font-family:var(--mono);font-size:12px;color:var(--orange);letter-spacing:0.08em;">2024</div>
+      <div>
+        <div style="font-size:17px;font-weight:700;letter-spacing:-0.01em;">Awwwards Site of the Day</div>
+        <div style="font-size:13px;color:var(--gray-600);margin-top:4px;">Arch Portfolio Website</div>
+      </div>
+      <div style="font-family:var(--mono);font-size:11px;color:var(--gray-400);letter-spacing:0.08em;">AWWWARDS</div>
+    </div>
+    <div style="display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;padding:32px 0;border-bottom:1px solid var(--gray-200);" class="reveal">
+      <div style="font-family:var(--mono);font-size:12px;color:var(--orange);letter-spacing:0.08em;">2023</div>
+      <div>
+        <div style="font-size:17px;font-weight:700;letter-spacing:-0.01em;">CSS Design Awards — Special Kudos</div>
+        <div style="font-size:13px;color:var(--gray-600);margin-top:4px;">Fold Magazine Website</div>
+      </div>
+      <div style="font-family:var(--mono);font-size:11px;color:var(--gray-400);letter-spacing:0.08em;">CSSDA</div>
+    </div>
+    <div style="display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;padding:32px 0;border-bottom:1px solid var(--gray-200);" class="reveal">
+      <div style="font-family:var(--mono);font-size:12px;color:var(--orange);letter-spacing:0.08em;">2023</div>
+      <div>
+        <div style="font-size:17px;font-weight:700;letter-spacing:-0.01em;">Dribbble Top Designer</div>
+        <div style="font-size:13px;color:var(--gray-600);margin-top:4px;">Top 100 Designers — Korea Region</div>
+      </div>
+      <div style="font-family:var(--mono);font-size:11px;color:var(--gray-400);letter-spacing:0.08em;">DRIBBBLE</div>
+    </div>
+    <div style="display:grid;grid-template-columns:80px 1fr auto;gap:32px;align-items:center;padding:32px 0;" class="reveal">
+      <div style="font-family:var(--mono);font-size:12px;color:var(--orange);letter-spacing:0.08em;">2022</div>
+      <div>
+        <div style="font-size:17px;font-weight:700;letter-spacing:-0.01em;">Red Dot Design Award</div>
+        <div style="font-size:13px;color:var(--gray-600);margin-top:4px;">Kite Travel App — Interface Design</div>
+      </div>
+      <div style="font-family:var(--mono);font-size:11px;color:var(--gray-400);letter-spacing:0.08em;">RED DOT</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--black);text-align:center;">
+  <p class="section-label" style="color:var(--orange);text-align:center;margin-bottom:20px;">Work Together</p>
+  <h2 class="section-title reveal" style="color:var(--white);text-align:center;margin-bottom:24px;">Let's create something<br>remarkable.</h2>
+  <div style="display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;" class="reveal">
+    <a href="contact.html" class="btn-primary">
+      Start a Project
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    <a href="work.html" class="btn-outline" style="color:white;border-color:#333;">View My Work</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">Better<span>.</span></div>
+      <p class="footer-tagline">Design that speaks for itself. Crafting meaningful digital experiences since 2019.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">Be</a>
+        <a href="#" class="social-link">Dr</a>
+        <a href="#" class="social-link">In</a>
+        <a href="#" class="social-link">Li</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigation</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Services</p>
+      <ul class="footer-links">
+        <li><a href="#">UI / UX Design</a></li>
+        <li><a href="#">Brand Identity</a></li>
+        <li><a href="#">Design Systems</a></li>
+        <li><a href="#">Web Design</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Contact</p>
+      <ul class="footer-links">
+        <li><a href="mailto:hello@better.design">hello@better.design</a></li>
+        <li><a href="#">Seoul, South Korea</a></li>
+        <li><a href="#">+82 10 0000 0000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Better. All rights reserved.</span>
+    <span>Designed with <a href="#">passion</a>.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

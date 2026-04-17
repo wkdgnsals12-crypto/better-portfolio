@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Better Portfolio</title>
+  <meta name="description" content="Selected work by Better — UI/UX Designer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Better<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html" class="active">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav">
+  <button class="mobile-close" aria-label="Close">✕</button>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home<span>.</span></a></li>
+    <li><a href="work.html" class="active">Work<span>.</span></a></li>
+    <li><a href="about.html">About<span>.</span></a></li>
+    <li><a href="contact.html">Contact<span>.</span></a></li>
+  </ul>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-label">Portfolio · 2019–2024</div>
+  <h1>Selected<br>Work.</h1>
+  <p>A curated collection of projects spanning product design, brand identity, and digital experiences.</p>
+</div>
+
+<!-- WORK SECTION -->
+<section>
+  <!-- FILTER -->
+  <div class="filter-tabs reveal">
+    <button class="filter-tab active" data-filter="all">All Work</button>
+    <button class="filter-tab" data-filter="product">Product Design</button>
+    <button class="filter-tab" data-filter="brand">Brand Identity</button>
+    <button class="filter-tab" data-filter="web">Web Design</button>
+    <button class="filter-tab" data-filter="system">Design System</button>
+    <button class="filter-tab" data-filter="mobile">Mobile App</button>
+  </div>
+
+  <div class="full-works-grid">
+
+    <div class="work-card-v reveal" data-cat="product">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#0d0d0d;color:#1a1a1a;">NOVA</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Product Design · 2024</div>
+        <div class="work-card-v-title">NOVA — Fintech App Redesign</div>
+        <p class="work-card-v-desc">Complete UX overhaul of a fintech platform, reducing task completion time by 40% and increasing user retention through simplified navigation patterns.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Figma</span>
+          <span class="tag">Prototyping</span>
+          <span class="tag">User Research</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="brand">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#f2f0ed;color:#e0dbd4;">OAK</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Brand Identity · 2024</div>
+        <div class="work-card-v-title">Oak Studio — Visual Identity</div>
+        <p class="work-card-v-desc">A refined brand system for a premium architecture studio — wordmark, stationery, environmental graphics, and a comprehensive brand guidelines document.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Branding</span>
+          <span class="tag">Typography</span>
+          <span class="tag">Print</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="web">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#0a0f1a;color:#0f1824;">PULSE</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Web Design · 2024</div>
+        <div class="work-card-v-title">Pulse — Health Platform</div>
+        <p class="work-card-v-desc">A comprehensive healthcare dashboard designed to surface critical patient metrics clearly, balancing data density with visual calm.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Dashboard</span>
+          <span class="tag">Data Viz</span>
+          <span class="tag">Accessibility</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="system">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#f5f2ee;color:#ece7e0;">FORM</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Design System · 2023</div>
+        <div class="work-card-v-title">Form — Design Language</div>
+        <p class="work-card-v-desc">An enterprise design system featuring 200+ components, design tokens, documentation site, and Figma library — adopted by 3 product teams.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Design System</span>
+          <span class="tag">Tokens</span>
+          <span class="tag">Figma Library</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="mobile">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#FF5500;color:#cc4400;">KITE</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Mobile App · 2023</div>
+        <div class="work-card-v-title">Kite — Travel Companion</div>
+        <p class="work-card-v-desc">An iOS travel app featuring AI-powered itinerary suggestions, offline maps, and social sharing. Rated 4.8/5 in the App Store within first month.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">iOS</span>
+          <span class="tag">Interaction Design</span>
+          <span class="tag">Motion</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="brand">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#1a1a1a;color:#262626;">FOLD</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Brand Identity · 2023</div>
+        <div class="work-card-v-title">Fold Magazine — Editorial</div>
+        <p class="work-card-v-desc">Art direction and layout design for an independent design culture magazine. Print and digital editions with distinctive typographic personality.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Editorial</span>
+          <span class="tag">Art Direction</span>
+          <span class="tag">Print</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="web">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#f8f6f4;color:#ece8e3;">ARCH</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Web Design · 2023</div>
+        <div class="work-card-v-title">Arch — Portfolio Site</div>
+        <p class="work-card-v-desc">A visually striking portfolio site for an architect, featuring full-screen project photography, smooth transitions, and award-winning scroll storytelling.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Web Design</span>
+          <span class="tag">Motion</span>
+          <span class="tag">Framer</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="product">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#0d1117;color:#161b22;">DEPOT</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Product Design · 2022</div>
+        <div class="work-card-v-title">Depot — Inventory SaaS</div>
+        <p class="work-card-v-desc">End-to-end product design for a B2B inventory management platform. Focused on simplifying complex workflows for non-technical warehouse staff.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">SaaS</span>
+          <span class="tag">B2B</span>
+          <span class="tag">UX Research</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-card-v reveal" data-cat="mobile">
+      <div class="work-img-v-wrap">
+        <div class="work-img-v-placeholder" style="background:#fafafa;color:#eee;">BLOOM</div>
+      </div>
+      <div class="work-card-v-body">
+        <div class="work-card-v-cat">Mobile App · 2022</div>
+        <div class="work-card-v-title">Bloom — Wellness App</div>
+        <p class="work-card-v-desc">A mindfulness and habit-tracking app with a gentle, calming aesthetic. Features custom illustration system and award-winning onboarding flow.</p>
+        <div class="work-card-v-tags">
+          <span class="tag">Android</span>
+          <span class="tag">iOS</span>
+          <span class="tag">Illustration</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--black);text-align:center;">
+  <p class="section-label" style="color:var(--orange);text-align:center;margin-bottom:20px;">Start a Project</p>
+  <h2 class="section-title reveal" style="color:var(--white);text-align:center;margin-bottom:24px;">Have a project in mind?</h2>
+  <p class="reveal" style="color:#666;font-size:16px;max-width:480px;margin:0 auto 40px;line-height:1.7;font-weight:300;">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+  <a href="contact.html" class="btn-primary reveal" style="display:inline-flex;">
+    Let's Work Together
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">Better<span>.</span></div>
+      <p class="footer-tagline">Design that speaks for itself. Crafting meaningful digital experiences since 2019.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">Be</a>
+        <a href="#" class="social-link">Dr</a>
+        <a href="#" class="social-link">In</a>
+        <a href="#" class="social-link">Li</a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigation</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Services</p>
+      <ul class="footer-links">
+        <li><a href="#">UI / UX Design</a></li>
+        <li><a href="#">Brand Identity</a></li>
+        <li><a href="#">Design Systems</a></li>
+        <li><a href="#">Web Design</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Contact</p>
+      <ul class="footer-links">
+        <li><a href="mailto:hello@better.design">hello@better.design</a></li>
+        <li><a href="#">Seoul, South Korea</a></li>
+        <li><a href="#">+82 10 0000 0000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Better. All rights reserved.</span>
+    <span>Designed with <a href="#">passion</a>.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
